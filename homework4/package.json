@@ -1,0 +1,11 @@
+{
+  "name": "pizza-api-tests-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Allure CLI for the Pizza Delivery API tests",
+  "scripts": {
+    "report": "allure generate allure-results --clean -o allure-report",
+    "report:open": "allure open allure-report -h 0.0.0.0 -p 5252"
+  },
+  "devDependencies": {"allure-commandline": "2.32.0"}
+}

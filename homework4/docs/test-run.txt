@@ -1,0 +1,14 @@
+..............................xxxxxxxxxx................................ [ 50%]
+.......................................................................  [100%]
+=========================== short test summary info ============================
+XFAIL tests/test_known_issues.py::test_invalid_request_body[POST-/orders-{"address":] - BUG-01: ошибка чтения тела запроса превращается в 500 вместо 400
+XFAIL tests/test_known_issues.py::test_invalid_request_body[POST-/orders-] - BUG-01: ошибка чтения тела запроса превращается в 500 вместо 400
+XFAIL tests/test_known_issues.py::test_invalid_request_body[POST-/orders-{"items": "wrong-type"}] - BUG-01: ошибка чтения тела запроса превращается в 500 вместо 400
+XFAIL tests/test_known_issues.py::test_invalid_quantity_type - BUG-01: ошибка чтения тела запроса превращается в 500 вместо 400
+XFAIL tests/test_known_issues.py::test_malformed_status_body - BUG-01: ошибка чтения тела запроса превращается в 500 вместо 400
+XFAIL tests/test_known_issues.py::test_missing_or_null_status[missing-status] - BUG-03: null status вызывает NullPointerException и HTTP 500 вместо 400
+XFAIL tests/test_known_issues.py::test_missing_or_null_status[null-status] - BUG-03: null status вызывает NullPointerException и HTTP 500 вместо 400
+XFAIL tests/test_known_issues.py::test_workflow_forbidden_transition[start-cooking] - BUG-02: запрещённый переход workflow возвращает 500 вместо 409
+XFAIL tests/test_known_issues.py::test_workflow_forbidden_transition[assign-courier] - BUG-02: запрещённый переход workflow возвращает 500 вместо 409
+XFAIL tests/test_known_issues.py::test_workflow_forbidden_transition[deliver] - BUG-02: запрещённый переход workflow возвращает 500 вместо 409
+133 passed, 10 xfailed in 3.35s
