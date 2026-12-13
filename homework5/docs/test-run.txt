@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-8.3.5, pluggy-1.7.0 -- C:\Users\maksi\project\QA\homework5\.venv-win\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\maksi\project\QA\homework5
+configfile: pytest.ini
+testpaths: tests
+plugins: allure-pytest-2.13.5
+collecting ... collected 7 items
+
+tests/test_ajax_data.py::test_ajax_data_is_loaded_and_clickable PASSED   [ 14%]
+tests/test_dynamic_table.py::test_chrome_cpu_matches_summary_after_reload PASSED [ 28%]
+tests/test_text_input.py::test_button_is_renamed[latin] PASSED           [ 42%]
+tests/test_text_input.py::test_button_is_renamed[cyrillic] PASSED        [ 57%]
+tests/test_text_input.py::test_button_is_renamed[special-characters] PASSED [ 71%]
+tests/test_text_input.py::test_button_can_be_renamed_twice PASSED        [ 85%]
+tests/test_text_input.py::test_empty_name_keeps_previous_button_name PASSED [100%]
+
+============================= 7 passed in 29.54s ==============================

@@ -1,0 +1,12 @@
+# Python 3.10+; resolved and verified on Python 3.12
+allure-pytest==2.13.5
+allure-python-commons==2.13.5
+attrs==26.1.0
+greenlet==3.5.6
+iniconfig==2.3.1
+packaging==26.4
+playwright==1.51.0
+pluggy==1.7.0
+pyee==12.1.1
+pytest==8.3.5
+typing-extensions==4.16.0

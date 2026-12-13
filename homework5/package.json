@@ -1,0 +1,10 @@
+{
+  "name": "playground-web-tests-report",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "report": "allure generate allure-results --clean -o allure-report",
+    "report:open": "allure open allure-report -h 127.0.0.1 -p 5252"
+  },
+  "devDependencies": {"allure-commandline": "2.32.0"}
+}
