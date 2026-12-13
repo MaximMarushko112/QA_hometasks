@@ -1,0 +1,15 @@
+✔ parameter ranges, types and min/max toppings remain valid (9.131935ms)
+✔ new user fits the QuickPizza username length limit (0.150267ms)
+✔ quote validator rejects empty and malformed payloads (0.209556ms)
+✔ rating and ratings structure validators (0.174744ms)
+✔ pizza validator requires a usable ID and non-empty ingredients (0.160964ms)
+✔ completion timestamps map to stable stage windows and the tail (0.628719ms)
+✔ profile has exactly five 25-second business stages and 2:1 reads/writes (0.161073ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 130.741305

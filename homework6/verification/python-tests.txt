@@ -1,0 +1,12 @@
+test_docker_memory_units (test_analysis.AnalyzerTests.test_docker_memory_units) ... ok
+test_metric_tag_order_is_irrelevant (test_analysis.AnalyzerTests.test_metric_tag_order_is_irrelevant) ... ok
+test_missing_origin_cannot_create_capacity_report (test_analysis.AnalyzerTests.test_missing_origin_cannot_create_capacity_report) ... ok
+test_native_data_without_limits_never_becomes_confirmed_capacity (test_analysis.AnalyzerTests.test_native_data_without_limits_never_becomes_confirmed_capacity) ... ok
+test_stats_are_joined_by_stage_time_and_transition_is_excluded (test_analysis.AnalyzerTests.test_stats_are_joined_by_stage_time_and_transition_is_excluded) ... ok
+test_strict_slo_boundaries (test_analysis.AnalyzerTests.test_strict_slo_boundaries) ... ok
+test_verify_only_flag_overrides_apparent_resource_metadata (test_analysis.AnalyzerTests.test_verify_only_flag_overrides_apparent_resource_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK

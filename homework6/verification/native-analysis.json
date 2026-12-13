@@ -1,0 +1,397 @@
+{
+  "origin_epoch": 1797165738.364,
+  "profile": {
+    "rates": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "stageSeconds": 5,
+    "settleSeconds": 1,
+    "steadySeconds": 4,
+    "iterationShares": {
+      "quotes": 0.6,
+      "ratings_read": 0.2,
+      "pizza_and_rating": 0.2
+    },
+    "expectedRps": [
+      6,
+      12,
+      18,
+      24,
+      30
+    ],
+    "verifyOnly": true
+  },
+  "rows": [
+    {
+      "stage": 1,
+      "target_iterations": 5,
+      "target_rps": 6.0,
+      "actual_rps": 6.0,
+      "requests": 24,
+      "med": 0.9514415,
+      "p95": 82.31672354999994,
+      "p99": 91.66551607,
+      "errors": 0,
+      "checks": 1,
+      "slo": true,
+      "delivered": true,
+      "cpu": {
+        "avg": null,
+        "max": null
+      },
+      "memory": {
+        "avg": null,
+        "max": null
+      },
+      "server_samples": 0,
+      "generator_cpu": {
+        "avg": null,
+        "max": null
+      },
+      "generator_rss": {
+        "avg": null,
+        "max": null
+      },
+      "endpoints": {
+        "quotes": {
+          "avg": 0.7852305833333334,
+          "min": 0.47702,
+          "med": 0.8053445,
+          "max": 1.083236,
+          "p(95)": 1.06315385,
+          "p(99)": 1.07921957,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_read": {
+          "avg": 1.0243769999999999,
+          "min": 0.837304,
+          "med": 0.9595465,
+          "max": 1.341111,
+          "p(95)": 1.2924290999999999,
+          "p(99)": 1.3313746199999998,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "pizza": {
+          "p(95)": 92.14485934999999,
+          "p(99)": 92.86387427,
+          "avg": 69.981877,
+          "min": 44.347629,
+          "med": 71.2681255,
+          "max": 93.043628,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_write": {
+          "max": 1.111463,
+          "p(95)": 1.1097233000000002,
+          "p(99)": 1.1111150600000002,
+          "avg": 0.9135925,
+          "min": 0.580604,
+          "med": 0.9811515000000001,
+          "error_rate": 0,
+          "check_rate": 1
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "target_iterations": 10,
+      "target_rps": 12.0,
+      "actual_rps": 12.0,
+      "requests": 48,
+      "med": 0.930591,
+      "p95": 50.82640549999999,
+      "p99": 78.46991327000003,
+      "errors": 0,
+      "checks": 1,
+      "slo": true,
+      "delivered": true,
+      "cpu": {
+        "avg": null,
+        "max": null
+      },
+      "memory": {
+        "avg": null,
+        "max": null
+      },
+      "server_samples": 0,
+      "generator_cpu": {
+        "avg": null,
+        "max": null
+      },
+      "generator_rss": {
+        "avg": null,
+        "max": null
+      },
+      "endpoints": {
+        "quotes": {
+          "p(95)": 1.3402525499999995,
+          "p(99)": 9.150976969999995,
+          "avg": 1.288713625,
+          "min": 0.424906,
+          "med": 0.8117205,
+          "max": 11.476567,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_read": {
+          "max": 2.041611,
+          "p(95)": 1.93373925,
+          "p(99)": 2.0200366499999998,
+          "avg": 1.372433625,
+          "min": 0.895449,
+          "med": 1.3739115000000002,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "pizza": {
+          "max": 94.246807,
+          "p(95)": 82.49805634999998,
+          "p(99)": 91.89705687,
+          "avg": 44.291378249999994,
+          "min": 16.492023,
+          "med": 41.801414,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_write": {
+          "p(99)": 1.08233053,
+          "avg": 0.8244699999999999,
+          "min": 0.586589,
+          "med": 0.8397300000000001,
+          "max": 1.092496,
+          "p(95)": 1.0416686499999999,
+          "error_rate": 0,
+          "check_rate": 1
+        }
+      }
+    },
+    {
+      "stage": 3,
+      "target_iterations": 15,
+      "target_rps": 18.0,
+      "actual_rps": 18.0,
+      "requests": 72,
+      "med": 0.996516,
+      "p95": 74.51127455000001,
+      "p99": 113.95818446000018,
+      "errors": 0,
+      "checks": 1,
+      "slo": true,
+      "delivered": true,
+      "cpu": {
+        "avg": null,
+        "max": null
+      },
+      "memory": {
+        "avg": null,
+        "max": null
+      },
+      "server_samples": 0,
+      "generator_cpu": {
+        "avg": null,
+        "max": null
+      },
+      "generator_rss": {
+        "avg": null,
+        "max": null
+      },
+      "endpoints": {
+        "quotes": {
+          "p(99)": 1.742016149999999,
+          "avg": 0.9201967499999998,
+          "min": 0.374921,
+          "med": 0.899047,
+          "max": 1.941695,
+          "p(95)": 1.35605275,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_read": {
+          "p(95)": 2.3566715499999997,
+          "p(99)": 2.5050391100000002,
+          "avg": 1.5218034166666667,
+          "min": 1.038922,
+          "med": 1.3388179999999998,
+          "max": 2.542131,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "pizza": {
+          "max": 134.418307,
+          "p(95)": 118.56891629999997,
+          "p(99)": 131.24842886000002,
+          "avg": 66.33112966666667,
+          "min": 10.823451,
+          "med": 71.44897499999999,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_write": {
+          "min": 0.599434,
+          "med": 0.7307250000000001,
+          "max": 0.94763,
+          "p(95)": 0.9095622999999999,
+          "p(99)": 0.94001646,
+          "avg": 0.7392897500000001,
+          "error_rate": 0,
+          "check_rate": 1
+        }
+      }
+    },
+    {
+      "stage": 4,
+      "target_iterations": 20,
+      "target_rps": 24.0,
+      "actual_rps": 24.0,
+      "requests": 96,
+      "med": 1.0216694999999998,
+      "p95": 64.358609,
+      "p99": 108.9633005499998,
+      "errors": 0,
+      "checks": 1,
+      "slo": true,
+      "delivered": true,
+      "cpu": {
+        "avg": null,
+        "max": null
+      },
+      "memory": {
+        "avg": null,
+        "max": null
+      },
+      "server_samples": 0,
+      "generator_cpu": {
+        "avg": null,
+        "max": null
+      },
+      "generator_rss": {
+        "avg": null,
+        "max": null
+      },
+      "endpoints": {
+        "quotes": {
+          "max": 2.549386,
+          "p(95)": 1.5294545499999999,
+          "p(99)": 2.2468874200000006,
+          "avg": 0.8916460833333332,
+          "min": 0.357525,
+          "med": 0.7812485,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_read": {
+          "max": 2.999131,
+          "p(95)": 2.6176645,
+          "p(99)": 2.9228377,
+          "avg": 1.7714556875,
+          "min": 1.183952,
+          "med": 1.5334045,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "pizza": {
+          "med": 56.098974,
+          "max": 177.63009,
+          "p(95)": 123.41946675,
+          "p(99)": 166.78796534999998,
+          "avg": 57.4122963125,
+          "min": 13.85562,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_write": {
+          "p(99)": 1.3376006,
+          "avg": 0.8243404999999999,
+          "min": 0.608342,
+          "med": 0.7920925,
+          "max": 1.391285,
+          "p(95)": 1.122863,
+          "error_rate": 0,
+          "check_rate": 1
+        }
+      }
+    },
+    {
+      "stage": 5,
+      "target_iterations": 25,
+      "target_rps": 30.0,
+      "actual_rps": 30.0,
+      "requests": 120,
+      "med": 0.911486,
+      "p95": 83.65966934999997,
+      "p99": 146.5968631100001,
+      "errors": 0,
+      "checks": 1,
+      "slo": true,
+      "delivered": true,
+      "cpu": {
+        "avg": null,
+        "max": null
+      },
+      "memory": {
+        "avg": null,
+        "max": null
+      },
+      "server_samples": 0,
+      "generator_cpu": {
+        "avg": null,
+        "max": null
+      },
+      "generator_rss": {
+        "avg": null,
+        "max": null
+      },
+      "endpoints": {
+        "quotes": {
+          "med": 0.7905329999999999,
+          "max": 5.392449,
+          "p(95)": 2.532276849999998,
+          "p(99)": 4.314479469999994,
+          "avg": 0.9351878500000002,
+          "min": 0.316317,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_read": {
+          "avg": 1.9979208999999993,
+          "min": 1.147978,
+          "med": 1.5953175000000002,
+          "max": 4.658102,
+          "p(95)": 3.6108752000000006,
+          "p(99)": 4.448656639999999,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "pizza": {
+          "med": 65.83809450000001,
+          "max": 165.131825,
+          "p(95)": 156.4586917,
+          "p(99)": 163.39719834,
+          "avg": 70.31426019999999,
+          "min": 12.625098,
+          "error_rate": 0,
+          "check_rate": 1
+        },
+        "ratings_write": {
+          "max": 2.181558,
+          "p(95)": 1.9526042000000001,
+          "p(99)": 2.1357672399999994,
+          "avg": 0.92908105,
+          "min": 0.6064,
+          "med": 0.8331375,
+          "error_rate": 0,
+          "check_rate": 1
+        }
+      }
+    }
+  ],
+  "dropped_iterations": 0,
+  "skipped_ratings": 0
+}
